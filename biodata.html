@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Biodata - PDW</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0">Formulir Biodata Mahasiswa</h4>
+                    </div>
+                    <div class="card-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-control" placeholder="Masukkan nama Anda" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label d-block">Jenis Kelamin</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="jk" id="l" value="Laki-laki" checked>
+                                    <label class="form-check-label" for="l">Laki-laki</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="jk" id="p" value="Perempuan">
+                                    <label class="form-check-label" for="p">Perempuan</label>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Program Studi</label>
+                                <select class="form-select">
+                                    <option selected disabled>Pilih Prodi...</option>
+                                    <option value="Informatika">Teknologi Informasi</option>
+                                    <option value="Elektro">Teknik Elektro</option>
+                                    <option value="Mesin">Teknik Mesin</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Minat Keahlian</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="web">
+                                    <label class="form-check-label" for="web">Web Development</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="cyber">
+                                    <label class="form-check-label" for="cyber">Cybersecurity</label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-success w-100">Kirim Data</button>
+                        </form>
+                    </div>
+                    <div class="card-footer text-center">
+                        <a href="index.html" class="text-decoration-none"> Kembali ke Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
